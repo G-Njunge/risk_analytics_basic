@@ -1,0 +1,35 @@
+# Environment
+.env
+.env.local
+.env.*.local
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+.DS_Store
+
+# Dependencies
+node_modules/
+__pycache__/
+*.pyc
+*.pyo
+*.egg-info/
+.pytest_cache/
+venv/
+env/
+
+# Build outputs
+dist/
+build/
+*.log
+
+# OS
+Thumbs.db
+.Thumbs.db
+
+# IDE Config (local)
+.vscode/settings.json
+.vscode/launch.json
